@@ -5,7 +5,6 @@ using CsvHelper;
 using QuestPDF.Fluent;
 using QuestPDF.Helpers;
 using QuestPDF.Infrastructure;
-using QuestPDF.Previewer;
 
 // QuestPDF setup
 QuestPDF.Settings.License = LicenseType.Community;
